@@ -21,9 +21,9 @@ class Stage:
     pressure:float
 
 STAGES=(
-    Stage("01 / THE MORNING RUSH",.27,2.1,.040,.13,.12),
-    Stage("02 / SHAKY HANDS",.40,2.8,.065,.19,.19),
-    Stage("03 / TOTAL CHAOS",.57,3.6,.09,.24,.25),
+    Stage("01 / THE MORNING RUSH",.39,2.1,.040,.13,.18),
+    Stage("02 / SHAKY HANDS",.46,2.8,.065,.19,.22),
+    Stage("03 / TOTAL CHAOS",.59,3.6,.09,.24,.25),
 )
 
 def inside_bowl(x,y):
